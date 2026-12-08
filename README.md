@@ -1,164 +1,100 @@
-# Ngomuso Mahlangu | Software Developer
+## Learning log
 
-\<p align="center">   \<a href="[https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=futureswee](https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme\&utm_medium=readme\&utm_campaign=header_image\&utm_content=futureswee)">     \<img src="[https://www.gitskins.com/api/section/hero?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4](https://www.gitskins.com/api/section/hero?username=futureswee\&theme=neon\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4)" alt="FutureSwee GitHub profile banner" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=futureswee"><img src="https://www.gitskins.com/api/section/hero?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4" alt="futureswee hero visual" /></a>
+</p>
 
-**Ngomuso Mahlangu** · Aspiring Software Developer | Java | PHP | JavaScript
+**Ngomuso Mahlangu** · Frontend or full-stack engineer
 
-I am a Computer Science graduate-in-progress from Tshwane University of Technology (TUT), passionate about software development, problem-solving and building practical technology solutions.
+## Currently learning
 
-My academic foundation is in **Java programming and Object-Oriented Programming (OOP)**, with additional exposure to mobile development, database administration, business analysis and modelling.
+> My consciousness is a wise man's common sense
 
-I am continuously expanding my skills in web development and exploring technologies that help me build scalable, useful applications.
-
-## 🎓 Academic Background
-
-**Tshwane University of Technology (TUT)**
-
-Diploma in Computer Science | 2022–2025
-
-Major areas of study:
-
-- Software Development (Programming)
-- Java and Object-Oriented Programming (OOP)
-- Mobile Development
-- Business Analysis and Modelling
-- Database Development and Administration
-
-## 🚀 Currently Learning
-
-> My consciousness is a wise man's common sense.
+**Learning next**
 
 - PHP
 - CSS
 - JavaScript
-- Full-stack web development
-- Database-driven application development
 
-## 💻 Technical Skills
+👥 **6** followers · **5** following
 
-**Programming & Software Development**
+## Tools I’m practicing
 
-- Java (Academic foundation)
-- PHP
-- JavaScript
-- Python
+- **PHP** · 63%
+- **CSS** · 18%
+- **JavaScript** · 10%
+- **Hack** · 8%
+- **Python** · 1%
 
-**Web Development**
+## Projects in progress
 
-- HTML5
-- CSS3
-- JavaScript
+<details>
+<summary><b>FutureSwee</b> · open source</summary>
 
-**Database Development**
-
-- MySQL
-- SQL
-- SQL Server
-
-**Other Areas**
-
-- Object-Oriented Programming
-- Mobile Application Development
-- Business Analysis and Modelling
-- UML and Use-case Modelling
-
-## 📊 Learning Progress
-
-| Technology | Progress |
-| ---------- | -------: |
-| PHP        |      63% |
-| CSS        |      18% |
-| JavaScript |      10% |
-| Hack       |       8% |
-| Python     |       1% |
-
-*Java is part of my academic foundation and is listed separately from my current self-reported learning progress.*
-
-## 🛠️ Tools I'm Practicing
-
-- Java & PHP
-- Visual Studio Code
-- Git & GitHub
-- MySQL
-- JavaScript
-- HTML & CSS
-- Python
-
-## 🔥 Projects in Progress
-
-\<details>
-\<summary>\<b>FutureSwee\</b> · Open Source\</summary>
-
-A selected project from my GitHub profile.
-
+A selected project from this GitHub profile.<br/>
 ⭐ 0 · 🍴 0
 
-[View Repository](https://github.com/FutureSwee/FutureSwee)
+[View repository](https://github.com/FutureSwee/FutureSwee)
+</details>
 
-\</details>
+<details>
+<summary><b>biaf-project</b> · JavaScript</summary>
 
-\<details>
-\<summary>\<b>biaf-project\</b> · JavaScript\</summary>
-
-A JavaScript-based project.
-
+A selected project from this GitHub profile.<br/>
 ⭐ 0 · 🍴 0
 
-[View Repository](https://github.com/FutureSwee/biaf-project)
+[View repository](https://github.com/FutureSwee/biaf-project)
+</details>
 
-\</details>
+<details>
+<summary><b>BIAF-website-demo</b> · open source</summary>
 
-\<details>
-\<summary>\<b>BIAF-website-demo\</b> · Web Development\</summary>
-
-Online business profile website.
-
+Online business profile<br/>
 ⭐ 0 · 🍴 0
 
-[View Repository](https://github.com/FutureSwee/BIAF-website-demo)
+[View repository](https://github.com/FutureSwee/BIAF-website-demo)
+</details>
 
-\</details>
+<details>
+<summary><b>node</b> · JavaScript</summary>
 
-\<details>
-\<summary>\<b>node\</b> · JavaScript\</summary>
-
-A JavaScript development project.
-
+A selected project from this GitHub profile.<br/>
 ⭐ 0 · 🍴 0
 
-[View Repository](https://github.com/FutureSwee/node)
+[View repository](https://github.com/FutureSwee/node)
+</details>
 
-\</details>
+<details>
+<summary><b>Online.marketplace.easytrade</b> · PHP</summary>
 
-\<details>
-\<summary>\<b>Online.marketplace.easytrade\</b> · PHP\</summary>
-
-An online marketplace project exploring PHP, Python and machine learning.
-
+Python,php,machine learning<br/>
 ⭐ 0 · 🍴 0
 
-[View Repository](https://github.com/FutureSwee/Online.marketplace.easytrade)
+[View repository](https://github.com/FutureSwee/Online.marketplace.easytrade)
+</details>
 
-\</details>
+## Progress so far
 
-## 📈 Progress So Far
-
-- **Current streak:** 1 day
+- **Current streak:** 1 days
 - **Longest streak:** 4 days
 - **Active days:** 59 days
 
-\<p align="center">   \<img src="[https://www.gitskins.com/api/section/stats?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4](https://www.gitskins.com/api/section/stats?username=futureswee\&theme=neon\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4)" alt="GitHub statistics" /> \</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4" alt="futureswee stats visual" />
+</p>
 
-## 🔥 Learning Streak
+## Learning streak
 
-\<p align="center">   \<img src="[https://www.gitskins.com/api/section/heatmap?username=futureswee&theme=neon](https://www.gitskins.com/api/section/heatmap?username=futureswee\&theme=neon)" alt="GitHub contribution activity" /> \</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=futureswee&theme=neon" alt="futureswee contribution activity" />
+</p>
 
-## 🤝 Let's Connect
+## Say hello
 
-\<p align="center">   \<img src="[https://www.gitskins.com/api/section/social?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4](https://www.gitskins.com/api/section/social?username=futureswee\&theme=neon\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4)" alt="Social profile" /> \</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4" alt="futureswee social visual" />
+</p>
 
-- **GitHub:** [FutureSwee](https://github.com/FutureSwee)
-- **LinkedIn:** [Ngomuso Mahlangu](https://www.linkedin.com/in/ngomuso-swee-0523a1337/)
-- **Email:** [ngomusoswee@gmail.com](mailto\:ngomusoswee@gmail.com)
+<a href="https://github.com/futureswee">GitHub</a>
 
-\<p align="center">   \<sub>Ngomuso Mahlangu · Code • Build • Innovate\</sub> \</p>
+<p align="center"><sub>Ngomuso Mahlangu · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=futureswee">GitSkins</a></sub></p>
