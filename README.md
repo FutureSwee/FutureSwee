@@ -14,9 +14,10 @@
   <img src="https://www.gitskins.com/api/section/projects?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4" alt="futureswee projects visual" />
 </p>
 
+- [RockPaperScissorsGame](https://github.com/FutureSwee/RockPaperScissorsGame) · ★ 1
+- [HomeAffairs](https://github.com/FutureSwee/HomeAffairs) · ★ 0
 - [FutureSwee](https://github.com/FutureSwee/FutureSwee) · ★ 0
 - [biaf-project](https://github.com/FutureSwee/biaf-project) · ★ 0
-- [BIAF-website-demo](https://github.com/FutureSwee/BIAF-website-demo) · ★ 0 — Online business profile
 - [node](https://github.com/FutureSwee/node) · ★ 0
 - [Online.marketplace.easytrade](https://github.com/FutureSwee/Online.marketplace.easytrade) · ★ 0 — Python,php,machine learning
 
@@ -36,7 +37,7 @@
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>5</b> public repositories, <b>0</b> stars, <b>128</b> contributions in the last year, a longest streak of <b>4</b> days and <b>6</b> followers.
+<b>6</b> public repositories, <b>1</b> stars, <b>134</b> contributions in the last year, a longest streak of <b>4</b> days and <b>6</b> followers.
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=futureswee&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106143991%3Fu%3Dc653d27fb01cdd05802fb17846ab30ba0fa413d1%26v%3D4" alt="futureswee stats visual" />
